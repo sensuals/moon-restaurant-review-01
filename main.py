@@ -4,19 +4,17 @@
 Writes exactly one sentence to /output/entry.txt when run by the
 program/v1 harness, and to ./output/entry.txt for local tests.
 
-The review: a two-star verdict that would still book again for the soup,
-because the steam fogged the diner's visor, the waiter read the menu by
-radio, and the bill charged for an Earthrise taken on faith — the only
-course served as described.
+The review: a two-star verdict from a diner who paid a premium for the
+table beside Armstrong's footprint, only for the waiter to set the bread
+plate on the footprint because the premium table was too small.
 """
 
 import os
 
 ENTRY = (
-    "Two stars, though I would book again for the soup: steam fogged my "
-    "visor at the first sip through the suit straw, so the waiter described "
-    "the menu by radio and billed me for an Earthrise I took on faith, "
-    "the only course served as described."
+    "Two stars: I paid $250 extra for the table beside Armstrong's "
+    "footprint, and the waiter set my bread plate on it because our "
+    "table was too small."
 )
 
 
