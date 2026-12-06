@@ -3,14 +3,19 @@
 
 Writes exactly one sentence to /output/entry.txt when run by the
 program/v1 harness, and to ./output/entry.txt for local tests.
+
+The review: a two-star verdict that would still book again for the soup,
+because the steam fogged the diner's visor, the waiter read the tasting
+menu by radio, and the bill charged full price for a view never seen.
 """
 
 import os
 
 ENTRY = (
-    "The Moon served my soup in a sealed pouch, charged extra for the "
-    "Earth-view window, and still earned a return booking for the silence "
-    "between courses."
+    "Two stars, though I would book again for the soup: steam fogged my "
+    "visor at the first sip through the suit straw, so the waiter described "
+    "the tasting menu by radio and the bill charged full price for a view "
+    "I never saw."
 )
 
 
